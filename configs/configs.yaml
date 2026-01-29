@@ -3,3 +3,6 @@ model:
 
 book_data:
   name: 'book'
+
+db:
+  collection_name: 'book''

@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
+from utils import get_most_similar_text
 
 app = FastAPI()
 
@@ -10,14 +11,8 @@ class InputData(BaseModel):
 def process_text(data: InputData):
     input_text = data.text
     
-    # ==============================================
-    # محل انجام کارها (Logic)
-    # ==============================================
+    similar_text = get_most_similar_text()
+
     
-    # ...
     
-    output_text = "این یک متن خروجی نمونه است"
-    
-    # ==============================================
-    
-    return {"result": output_text}
+    return {"result": similar_text}
