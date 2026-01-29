@@ -1,0 +1,5 @@
+model:
+  name: "sentence-transformers/all-MiniLM-L6-v2"
+
+book_data:
+  name: 'book'
